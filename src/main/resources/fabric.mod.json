@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "pylon",
   "version": "${version}",
-  "name": "Pylon",
+  "name": "Emerald Pylon",
   "icon": "assets/pylon/icon.png",
   "authors": [ "notdevcody" ],
   "license": "LGPL-3.0-only",
